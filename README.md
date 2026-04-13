@@ -1,0 +1,1 @@
+# python_simple_mathetic_fuction
